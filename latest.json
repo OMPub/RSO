@@ -1,15 +1,15 @@
 {
-  "annotations_sha256": "188e7fdad9af672f9a4a8402b85c43de5089777cde72ba2107fb2c3e45c162ab",
-  "asset_name": "rso-archive-2026-11-28.tar.gz",
-  "asset_url": "https://github.com/OMPub/RSO/releases/download/rso-archive-2026-11-28/rso-archive-2026-11-28.tar.gz",
-  "bundle_sha256": "aeb13f36351b14f2a75659c88b4c3db5c40b640dfb26631723499e5824240d1e",
-  "conjunctions_sha256": "9877b24fa2216ab5d3db54e112504995a53fad8ba16cc4818791d36c831e3cd3",
+  "annotations_sha256": "a76593af5d366b4a5e0104164554093c2fbaecd42933e3fa24c3bc20d3f8ab6c",
+  "asset_name": "rso-archive-2026-11-29.tar.gz",
+  "asset_url": "https://github.com/OMPub/RSO/releases/download/rso-archive-2026-11-29/rso-archive-2026-11-29.tar.gz",
+  "bundle_sha256": "ef12c07c7146f960885f3b13a608d7d42841b65c04bc8db5aa0df53374e1231a",
+  "conjunctions_sha256": "8df87697a1c1a1776a1f335105c4f3421913337658ca76f51368f771552e297d",
   "content_schema": "rso-core-v1",
-  "content_sha256": "187083258900d36d6b94bbd6b1db13910c3e3483c616c1050ff405c1ec37d5c0",
-  "date": "2026-11-28",
-  "generated_at_utc": "2026-11-28T07:50:04Z",
-  "object_count": 69984,
+  "content_sha256": "c15462c711f28dbbccf1dc60fc32c2c7169e912370ba8840ef057e90f0bed453",
+  "date": "2026-11-29",
+  "generated_at_utc": "2026-11-29T07:28:48Z",
+  "object_count": 69989,
   "schema": "rso-latest-v1",
-  "sha256": "2170890ce2b95c96fc6191fa747f73bad96c2dc6c7c639520781f5885d015c42",
-  "tag": "rso-archive-2026-11-28"
+  "sha256": "d840554737b7032795b0f8c3c930bcab3eaca0941b4ff05c076436cdf12eb8be",
+  "tag": "rso-archive-2026-11-29"
 }
