@@ -1,0 +1,513 @@
+{
+  "api_query_paths": [
+    "/class/satcat_change/CHANGE_MADE/2026-11-29T00:00:00--2026-11-30T00:00:00/orderby/CHANGE_MADE%20asc/format/json",
+    "/class/decay/MSG_EPOCH/2026-11-29T00:00:00--2026-11-30T00:00:00/MSG_TYPE/Historical/DECAY_EPOCH/2026-10-30--2026-12-07/orderby/MSG_EPOCH%20asc/format/json",
+    "/class/tip/MSG_EPOCH/2026-11-29T00:00:00--2026-11-30T00:00:00/DECAY_EPOCH/2026-10-30--2027-01-29/orderby/MSG_EPOCH%20asc/format/json"
+  ],
+  "baseline": false,
+  "catalog_changes": [
+    {
+      "current": "LARGE",
+      "field": "RCS_SIZE",
+      "first_observation": false,
+      "norad_cat_id": "2216",
+      "previous": "MEDIUM"
+    },
+    {
+      "current": "MEDIUM",
+      "field": "RCS_SIZE",
+      "first_observation": false,
+      "norad_cat_id": "2219",
+      "previous": "LARGE"
+    },
+    {
+      "current": "MEDIUM",
+      "field": "RCS_SIZE",
+      "first_observation": false,
+      "norad_cat_id": "2654",
+      "previous": "LARGE"
+    },
+    {
+      "current": "LARGE",
+      "field": "RCS_SIZE",
+      "first_observation": false,
+      "norad_cat_id": "40546",
+      "previous": "MEDIUM"
+    },
+    {
+      "current": "MEDIUM",
+      "field": "RCS_SIZE",
+      "first_observation": false,
+      "norad_cat_id": "43333",
+      "previous": "LARGE"
+    },
+    {
+      "current": "MEDIUM",
+      "field": "RCS_SIZE",
+      "first_observation": false,
+      "norad_cat_id": "54482",
+      "previous": "SMALL"
+    },
+    {
+      "current": "LARGE",
+      "field": "RCS_SIZE",
+      "first_observation": false,
+      "norad_cat_id": "100788",
+      "previous": "MEDIUM"
+    },
+    {
+      "current": "MEDIUM",
+      "field": "RCS_SIZE",
+      "first_observation": false,
+      "norad_cat_id": "100831",
+      "previous": "LARGE"
+    },
+    {
+      "current": "LARGE",
+      "field": "RCS_SIZE",
+      "first_observation": false,
+      "norad_cat_id": "101220",
+      "previous": null
+    },
+    {
+      "current": "LARGE",
+      "field": "RCS_SIZE",
+      "first_observation": false,
+      "norad_cat_id": "101243",
+      "previous": null
+    },
+    {
+      "current": "LARGE",
+      "field": "RCS_SIZE",
+      "first_observation": false,
+      "norad_cat_id": "101244",
+      "previous": null
+    },
+    {
+      "current": "LARGE",
+      "field": "RCS_SIZE",
+      "first_observation": false,
+      "norad_cat_id": "101249",
+      "previous": null
+    },
+    {
+      "current": "LARGE",
+      "field": "RCS_SIZE",
+      "first_observation": false,
+      "norad_cat_id": "101360",
+      "previous": null
+    },
+    {
+      "current": "LARGE",
+      "field": "RCS_SIZE",
+      "first_observation": false,
+      "norad_cat_id": "101363",
+      "previous": null
+    },
+    {
+      "current": "LARGE",
+      "field": "RCS_SIZE",
+      "first_observation": false,
+      "norad_cat_id": "101365",
+      "previous": null
+    },
+    {
+      "current": "LARGE",
+      "field": "RCS_SIZE",
+      "first_observation": false,
+      "norad_cat_id": "101366",
+      "previous": null
+    },
+    {
+      "current": "LARGE",
+      "field": "RCS_SIZE",
+      "first_observation": false,
+      "norad_cat_id": "101367",
+      "previous": null
+    },
+    {
+      "current": "LARGE",
+      "field": "RCS_SIZE",
+      "first_observation": false,
+      "norad_cat_id": "101377",
+      "previous": null
+    },
+    {
+      "current": "LARGE",
+      "field": "RCS_SIZE",
+      "first_observation": false,
+      "norad_cat_id": "101378",
+      "previous": null
+    },
+    {
+      "current": "LARGE",
+      "field": "RCS_SIZE",
+      "first_observation": false,
+      "norad_cat_id": "101380",
+      "previous": null
+    },
+    {
+      "current": "LARGE",
+      "field": "RCS_SIZE",
+      "first_observation": false,
+      "norad_cat_id": "101381",
+      "previous": null
+    },
+    {
+      "current": "LARGE",
+      "field": "RCS_SIZE",
+      "first_observation": false,
+      "norad_cat_id": "101382",
+      "previous": null
+    },
+    {
+      "current": "JPN",
+      "field": "COUNTRY_CODE",
+      "first_observation": false,
+      "norad_cat_id": "101517",
+      "previous": null
+    },
+    {
+      "current": "2026-11-27",
+      "field": "LAUNCH_DATE",
+      "first_observation": false,
+      "norad_cat_id": "101517",
+      "previous": null
+    },
+    {
+      "current": "RLLC",
+      "field": "SITE",
+      "first_observation": false,
+      "norad_cat_id": "101517",
+      "previous": null
+    },
+    {
+      "current": "US",
+      "field": "COUNTRY_CODE",
+      "first_observation": false,
+      "norad_cat_id": "101518",
+      "previous": null
+    },
+    {
+      "current": "2026-11-27",
+      "field": "LAUNCH_DATE",
+      "first_observation": false,
+      "norad_cat_id": "101518",
+      "previous": null
+    },
+    {
+      "current": "RLLC",
+      "field": "SITE",
+      "first_observation": false,
+      "norad_cat_id": "101518",
+      "previous": null
+    },
+    {
+      "current": "US",
+      "field": "COUNTRY_CODE",
+      "first_observation": false,
+      "norad_cat_id": "101519",
+      "previous": null
+    },
+    {
+      "current": "2026-11-27",
+      "field": "LAUNCH_DATE",
+      "first_observation": false,
+      "norad_cat_id": "101519",
+      "previous": null
+    },
+    {
+      "current": "RLLC",
+      "field": "SITE",
+      "first_observation": false,
+      "norad_cat_id": "101519",
+      "previous": null
+    },
+    {
+      "current": "PRC",
+      "field": "COUNTRY_CODE",
+      "first_observation": false,
+      "norad_cat_id": "101520",
+      "previous": null
+    },
+    {
+      "current": "2026-11-27",
+      "field": "LAUNCH_DATE",
+      "first_observation": false,
+      "norad_cat_id": "101520",
+      "previous": null
+    },
+    {
+      "current": "TSC",
+      "field": "SITE",
+      "first_observation": false,
+      "norad_cat_id": "101520",
+      "previous": null
+    },
+    {
+      "current": "PRC",
+      "field": "COUNTRY_CODE",
+      "first_observation": false,
+      "norad_cat_id": "101521",
+      "previous": null
+    },
+    {
+      "current": "2026-11-27",
+      "field": "LAUNCH_DATE",
+      "first_observation": false,
+      "norad_cat_id": "101521",
+      "previous": null
+    },
+    {
+      "current": "TSC",
+      "field": "SITE",
+      "first_observation": false,
+      "norad_cat_id": "101521",
+      "previous": null
+    }
+  ],
+  "date": "2026-11-30",
+  "decay_messages": [
+    {
+      "COUNTRY": "US",
+      "DECAY_EPOCH": "2026-11-29 0:00:00",
+      "INTLDES": "2025-014Y",
+      "MSG_EPOCH": "2026-11-29 06:55:00",
+      "MSG_TYPE": "Historical",
+      "NORAD_CAT_ID": "62757",
+      "OBJECT_ID": "2025-014Y",
+      "OBJECT_NAME": "USA 486",
+      "OBJECT_NUMBER": "62757",
+      "PRECEDENCE": "2",
+      "RCS": "0",
+      "RCS_SIZE": "LARGE",
+      "SOURCE": "decay_msg"
+    },
+    {
+      "COUNTRY": "US",
+      "DECAY_EPOCH": "2026-11-29 0:00:00",
+      "INTLDES": "2019-074AS",
+      "MSG_EPOCH": "2026-11-29 11:07:00",
+      "MSG_TYPE": "Historical",
+      "NORAD_CAT_ID": "44753",
+      "OBJECT_ID": "2019-074AS",
+      "OBJECT_NAME": "STARLINK-1048",
+      "OBJECT_NUMBER": "44753",
+      "PRECEDENCE": "2",
+      "RCS": "0",
+      "RCS_SIZE": "LARGE",
+      "SOURCE": "decay_msg"
+    },
+    {
+      "COUNTRY": "FR",
+      "DECAY_EPOCH": "2026-11-19 0:00:00",
+      "INTLDES": "2019-049D",
+      "MSG_EPOCH": "2026-11-29 18:05:23",
+      "MSG_TYPE": "Historical",
+      "NORAD_CAT_ID": "44478",
+      "OBJECT_ID": "2019-049D",
+      "OBJECT_NAME": "ARIANE 5 DEB (SYLDA)",
+      "OBJECT_NUMBER": "44478",
+      "PRECEDENCE": "1",
+      "RCS": "0",
+      "RCS_SIZE": "LARGE",
+      "SOURCE": "satcat"
+    }
+  ],
+  "fields": [
+    "COUNTRY_CODE",
+    "DECAY_DATE",
+    "LAUNCH_DATE",
+    "OBJECT_ID",
+    "OBJECT_NAME",
+    "OBJECT_TYPE",
+    "RCS_SIZE",
+    "SITE",
+    "TLE_LINE0"
+  ],
+  "observation_lag_days": 0,
+  "observed_at_utc": "2026-11-30T08:22:00Z",
+  "satcat_changes": [
+    {
+      "CHANGE_MADE": "2026-11-29 18:05:23",
+      "CURRENT_COUNTRY": "FR",
+      "CURRENT_DECAY": "2026-11-19",
+      "CURRENT_INTLDES": "2019-049D",
+      "CURRENT_LAUNCH": "2019-08-06",
+      "CURRENT_NAME": "ARIANE 5 DEB (SYLDA)",
+      "NORAD_CAT_ID": "44478",
+      "OBJECT_NUMBER": "44478",
+      "PREVIOUS_COUNTRY": "FR",
+      "PREVIOUS_DECAY": null,
+      "PREVIOUS_INTLDES": "2019-049D",
+      "PREVIOUS_LAUNCH": "2019-08-06",
+      "PREVIOUS_NAME": "ARIANE 5 DEB (SYLDA)"
+    }
+  ],
+  "schema": "rso-annotations-v2",
+  "source": "space-track.org",
+  "tip_messages": [
+    {
+      "DECAY_EPOCH": "2026-11-29 05:33:00",
+      "DIRECTION": "ascending",
+      "HIGH_INTEREST": "N",
+      "ID": "67902",
+      "INCL": "53",
+      "INSERT_EPOCH": "2026-11-29 00:36:28",
+      "LAT": "-47.2",
+      "LON": "87.5",
+      "MSG_EPOCH": "2026-11-29 00:31:00",
+      "NEXT_REPORT": "2",
+      "NORAD_CAT_ID": "44753",
+      "OBJECT_NUMBER": "44753",
+      "REV": "39066",
+      "WINDOW": "60"
+    },
+    {
+      "DECAY_EPOCH": "2026-11-29 02:35:00",
+      "DIRECTION": "ascending",
+      "HIGH_INTEREST": "N",
+      "ID": "67904",
+      "INCL": "51.658",
+      "INSERT_EPOCH": "2026-11-29 04:56:28",
+      "LAT": "-46.784",
+      "LON": "27.52",
+      "MSG_EPOCH": "2026-11-29 01:06:00",
+      "NEXT_REPORT": "0",
+      "NORAD_CAT_ID": "101458",
+      "OBJECT_NUMBER": "101458",
+      "REV": "77",
+      "WINDOW": "6"
+    },
+    {
+      "DECAY_EPOCH": "2026-11-29 05:20:00",
+      "DIRECTION": "ascending",
+      "HIGH_INTEREST": "N",
+      "ID": "67903",
+      "INCL": "53",
+      "INSERT_EPOCH": "2026-11-29 04:36:31",
+      "LAT": "-42.1",
+      "LON": "7.8",
+      "MSG_EPOCH": "2026-11-29 04:29:00",
+      "NEXT_REPORT": "0",
+      "NORAD_CAT_ID": "44753",
+      "OBJECT_NUMBER": "44753",
+      "REV": "39066",
+      "WINDOW": "24"
+    },
+    {
+      "DECAY_EPOCH": "2026-11-29 00:13:00",
+      "DIRECTION": "ascending",
+      "HIGH_INTEREST": "N",
+      "ID": "67905",
+      "INCL": "43",
+      "INSERT_EPOCH": "2026-11-29 06:36:33",
+      "LAT": "-40.3",
+      "LON": "48.4",
+      "MSG_EPOCH": "2026-11-29 06:25:00",
+      "NEXT_REPORT": "0",
+      "NORAD_CAT_ID": "62757",
+      "OBJECT_NUMBER": "62757",
+      "REV": "10684",
+      "WINDOW": "1"
+    },
+    {
+      "DECAY_EPOCH": "2026-11-29 04:31:00",
+      "DIRECTION": "descending",
+      "HIGH_INTEREST": "N",
+      "ID": "67907",
+      "INCL": "51.658",
+      "INSERT_EPOCH": "2026-11-29 11:33:07",
+      "LAT": "-48.163",
+      "LON": "45.052",
+      "MSG_EPOCH": "2026-11-29 10:48:00",
+      "NEXT_REPORT": "0",
+      "NORAD_CAT_ID": "101458",
+      "OBJECT_NUMBER": "101458",
+      "REV": "79",
+      "WINDOW": "29"
+    },
+    {
+      "DECAY_EPOCH": "2026-11-29 05:34:00",
+      "DIRECTION": "ascending",
+      "HIGH_INTEREST": "N",
+      "ID": "67906",
+      "INCL": "53",
+      "INSERT_EPOCH": "2026-11-29 11:06:19",
+      "LAT": "-45.1",
+      "LON": "92.7",
+      "MSG_EPOCH": "2026-11-29 11:01:00",
+      "NEXT_REPORT": "0",
+      "NORAD_CAT_ID": "44753",
+      "OBJECT_NUMBER": "44753",
+      "REV": "39065",
+      "WINDOW": "2"
+    },
+    {
+      "DECAY_EPOCH": "2026-11-30 11:25:00",
+      "DIRECTION": "descending",
+      "HIGH_INTEREST": "N",
+      "ID": "67908",
+      "INCL": "97.6",
+      "INSERT_EPOCH": "2026-11-29 11:56:21",
+      "LAT": "47.9",
+      "LON": "179.9",
+      "MSG_EPOCH": "2026-11-29 11:50:00",
+      "NEXT_REPORT": "12",
+      "NORAD_CAT_ID": "53667",
+      "OBJECT_NUMBER": "53667",
+      "REV": "23445",
+      "WINDOW": "240"
+    },
+    {
+      "DECAY_EPOCH": "2026-12-03 15:55:00",
+      "DIRECTION": "descending",
+      "HIGH_INTEREST": "N",
+      "ID": "67909",
+      "INCL": "70",
+      "INSERT_EPOCH": "2026-11-29 16:46:32",
+      "LAT": "7",
+      "LON": "307.9",
+      "MSG_EPOCH": "2026-11-29 16:42:00",
+      "NEXT_REPORT": "72",
+      "NORAD_CAT_ID": "49139",
+      "OBJECT_NUMBER": "49139",
+      "REV": "28825",
+      "WINDOW": "1140"
+    },
+    {
+      "DECAY_EPOCH": "2026-11-30 17:10:00",
+      "DIRECTION": "ascending",
+      "HIGH_INTEREST": "N",
+      "ID": "67910",
+      "INCL": "97.6",
+      "INSERT_EPOCH": "2026-11-29 16:56:31",
+      "LAT": "-68.5",
+      "LON": "308.7",
+      "MSG_EPOCH": "2026-11-29 16:52:00",
+      "NEXT_REPORT": "12",
+      "NORAD_CAT_ID": "53509",
+      "OBJECT_NUMBER": "53509",
+      "REV": "23740",
+      "WINDOW": "300"
+    },
+    {
+      "DECAY_EPOCH": "2026-11-30 07:59:00",
+      "DIRECTION": "descending",
+      "HIGH_INTEREST": "N",
+      "ID": "67911",
+      "INCL": "97.6",
+      "INSERT_EPOCH": "2026-11-29 20:46:22",
+      "LAT": "2",
+      "LON": "43",
+      "MSG_EPOCH": "2026-11-29 20:34:00",
+      "NEXT_REPORT": "6",
+      "NORAD_CAT_ID": "53667",
+      "OBJECT_NUMBER": "53667",
+      "REV": "23443",
+      "WINDOW": "120"
+    }
+  ],
+  "window_end_utc": "2026-11-30T00:00:00Z",
+  "window_start_utc": "2026-11-29T00:00:00Z"
+}
