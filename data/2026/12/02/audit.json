@@ -1,0 +1,23 @@
+{
+  "api_class": "gp",
+  "api_query_base": "https://www.space-track.org/basicspacedata/query",
+  "api_query_paths": [
+    "/class/gp/orderby/NORAD_CAT_ID%20asc/format/json"
+  ],
+  "archive_object_count": 69995,
+  "current_gp_object_count": 69998,
+  "date": "2026-12-02",
+  "missing_from_current_gp": [],
+  "missing_from_current_gp_count": 0,
+  "observed_at_utc": "2026-12-02T21:39:53Z",
+  "present_ids_sha256": "d517362e3963c6b60b91bf4466bbf1592aeab9e624ec83e9b75641ed109ea7e8",
+  "present_in_current_gp_not_in_archive": [
+    "101551",
+    "101552",
+    "101554"
+  ],
+  "present_in_current_gp_not_in_archive_count": 3,
+  "reappeared_in_current_gp": [],
+  "reappeared_in_current_gp_count": 0,
+  "source": "space-track.org"
+}
