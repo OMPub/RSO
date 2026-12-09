@@ -2,48 +2,48 @@
   "branch": "node",
   "chunks": [
     {
-      "count": 233,
+      "count": 234,
       "first": "2026-04-20",
-      "last": "2026-12-08",
+      "last": "2026-12-09",
       "path": "index/2026.json",
-      "sha256": "3b06a0e29d87ea13e33a1a9b89d9cb2ced75fa5a9a963e6e1ff91a7a47373e74",
+      "sha256": "f9e4a5e904a9405a5a4f722ee947f78c1d3ad29545cb7273af9f10e567bc5b2f",
       "year": "2026"
     }
   ],
-  "day_count": 233,
+  "day_count": 234,
   "first": "2026-04-20",
-  "generated_at_utc": "2026-12-08T10:59:20Z",
-  "latest": "2026-12-08",
+  "generated_at_utc": "2026-12-09T11:22:14Z",
+  "latest": "2026-12-09",
   "latestEntry": {
     "anno_summary": {
-      "decay_notices": 9,
-      "directory_changes": 2,
-      "tip_count": 23
+      "decay_notices": 12,
+      "directory_changes": 8,
+      "tip_count": 45
     },
     "band_counts": {
       "geo": 1862,
-      "leo": 30692,
+      "leo": 30690,
       "meo": 3704
     },
-    "catalog_url": "https://raw.githubusercontent.com/OMPub/RSO/node/data/2026/12/08/catalog.json.gz",
+    "catalog_url": "https://raw.githubusercontent.com/OMPub/RSO/node/data/2026/12/09/catalog.json.gz",
     "catalog_url_kind": "catalog_gz",
-    "compressed_bytes": 11745805,
+    "compressed_bytes": 11685491,
     "content_schema": "rso-core-v1",
-    "content_sha256": "277709fea9bb135adadd2ac62da7d38b279c5d6d9db1a76f6cc19cabd6c0c730",
-    "date": "2026-12-08",
+    "content_sha256": "244af9adc4923ce157da1d7f4de0d641a3ab39d3793b8b59c793706bd257fbb0",
+    "date": "2026-12-09",
     "delta": {
       "decayed": 0,
       "new": 0,
-      "updated": 28133
+      "updated": 30345
     },
     "object_count": 70009,
-    "on_orbit_count": 36258,
+    "on_orbit_count": 36256,
     "provenance": "rolling_gp_history_delta",
-    "reentered_count": 33751,
-    "sha256": "6996a39b12b68081c913cbe34d3d837974f3f0ef8b969f5d3445098caa1ed441",
+    "reentered_count": 33753,
+    "sha256": "154db1948102129c9d8918b24876cc99804a032d143395bdf1d9792a4cd90a1c",
     "type_counts": {
       "debris": 12507,
-      "payload": 20233,
+      "payload": 20231,
       "rocket": 2298,
       "tba": 0,
       "unknown": 1220
