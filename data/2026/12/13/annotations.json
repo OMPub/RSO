@@ -1,0 +1,1298 @@
+{
+  "api_query_paths": [
+    "/class/satcat_change/CHANGE_MADE/2026-12-12T00:00:00--2026-12-13T00:00:00/orderby/CHANGE_MADE%20asc/format/json",
+    "/class/decay/MSG_EPOCH/2026-12-12T00:00:00--2026-12-13T00:00:00/MSG_TYPE/Historical/DECAY_EPOCH/2026-11-12--2026-12-20/orderby/MSG_EPOCH%20asc/format/json",
+    "/class/tip/MSG_EPOCH/2026-12-12T00:00:00--2026-12-13T00:00:00/DECAY_EPOCH/2026-11-12--2027-02-11/orderby/MSG_EPOCH%20asc/format/json"
+  ],
+  "baseline": false,
+  "catalog_changes": [
+    {
+      "current": "LARGE",
+      "field": "RCS_SIZE",
+      "first_observation": false,
+      "norad_cat_id": "2654",
+      "previous": "MEDIUM"
+    },
+    {
+      "current": "MEDIUM",
+      "field": "RCS_SIZE",
+      "first_observation": false,
+      "norad_cat_id": "13825",
+      "previous": "SMALL"
+    },
+    {
+      "current": "MEDIUM",
+      "field": "RCS_SIZE",
+      "first_observation": false,
+      "norad_cat_id": "23264",
+      "previous": "SMALL"
+    },
+    {
+      "current": "MEDIUM",
+      "field": "RCS_SIZE",
+      "first_observation": false,
+      "norad_cat_id": "32983",
+      "previous": "SMALL"
+    },
+    {
+      "current": "MEDIUM",
+      "field": "RCS_SIZE",
+      "first_observation": false,
+      "norad_cat_id": "36209",
+      "previous": "SMALL"
+    },
+    {
+      "current": "MEDIUM",
+      "field": "RCS_SIZE",
+      "first_observation": false,
+      "norad_cat_id": "36663",
+      "previous": "SMALL"
+    },
+    {
+      "current": "MEDIUM",
+      "field": "RCS_SIZE",
+      "first_observation": false,
+      "norad_cat_id": "43966",
+      "previous": "SMALL"
+    },
+    {
+      "current": "UNKNOWN",
+      "field": "OBJECT_ID",
+      "first_observation": true,
+      "norad_cat_id": "85406",
+      "previous": null
+    },
+    {
+      "current": "TBA - TO BE ASSIGNED",
+      "field": "OBJECT_NAME",
+      "first_observation": true,
+      "norad_cat_id": "85406",
+      "previous": null
+    },
+    {
+      "current": "UNKNOWN",
+      "field": "OBJECT_TYPE",
+      "first_observation": true,
+      "norad_cat_id": "85406",
+      "previous": null
+    },
+    {
+      "current": "0 TBA - TO BE ASSIGNED",
+      "field": "TLE_LINE0",
+      "first_observation": true,
+      "norad_cat_id": "85406",
+      "previous": null
+    },
+    {
+      "current": "FREGAT R/B",
+      "field": "OBJECT_NAME",
+      "first_observation": false,
+      "norad_cat_id": "101319",
+      "previous": "OBJECT B"
+    },
+    {
+      "current": "ROCKET BODY",
+      "field": "OBJECT_TYPE",
+      "first_observation": false,
+      "norad_cat_id": "101319",
+      "previous": "PAYLOAD"
+    },
+    {
+      "current": "0 FREGAT R/B",
+      "field": "TLE_LINE0",
+      "first_observation": false,
+      "norad_cat_id": "101319",
+      "previous": "0 OBJECT B"
+    },
+    {
+      "current": "UK",
+      "field": "COUNTRY_CODE",
+      "first_observation": false,
+      "norad_cat_id": "101605",
+      "previous": null
+    },
+    {
+      "current": "2026-12-07",
+      "field": "LAUNCH_DATE",
+      "first_observation": false,
+      "norad_cat_id": "101605",
+      "previous": null
+    },
+    {
+      "current": "AFWTR",
+      "field": "SITE",
+      "first_observation": false,
+      "norad_cat_id": "101605",
+      "previous": null
+    },
+    {
+      "current": "UK",
+      "field": "COUNTRY_CODE",
+      "first_observation": false,
+      "norad_cat_id": "101606",
+      "previous": null
+    },
+    {
+      "current": "2026-12-07",
+      "field": "LAUNCH_DATE",
+      "first_observation": false,
+      "norad_cat_id": "101606",
+      "previous": null
+    },
+    {
+      "current": "AFWTR",
+      "field": "SITE",
+      "first_observation": false,
+      "norad_cat_id": "101606",
+      "previous": null
+    },
+    {
+      "current": "UK",
+      "field": "COUNTRY_CODE",
+      "first_observation": false,
+      "norad_cat_id": "101607",
+      "previous": null
+    },
+    {
+      "current": "2026-12-07",
+      "field": "LAUNCH_DATE",
+      "first_observation": false,
+      "norad_cat_id": "101607",
+      "previous": null
+    },
+    {
+      "current": "AFWTR",
+      "field": "SITE",
+      "first_observation": false,
+      "norad_cat_id": "101607",
+      "previous": null
+    },
+    {
+      "current": "UK",
+      "field": "COUNTRY_CODE",
+      "first_observation": false,
+      "norad_cat_id": "101608",
+      "previous": null
+    },
+    {
+      "current": "2026-12-07",
+      "field": "LAUNCH_DATE",
+      "first_observation": false,
+      "norad_cat_id": "101608",
+      "previous": null
+    },
+    {
+      "current": "AFWTR",
+      "field": "SITE",
+      "first_observation": false,
+      "norad_cat_id": "101608",
+      "previous": null
+    },
+    {
+      "current": "UK",
+      "field": "COUNTRY_CODE",
+      "first_observation": false,
+      "norad_cat_id": "101609",
+      "previous": null
+    },
+    {
+      "current": "2026-12-07",
+      "field": "LAUNCH_DATE",
+      "first_observation": false,
+      "norad_cat_id": "101609",
+      "previous": null
+    },
+    {
+      "current": "AFWTR",
+      "field": "SITE",
+      "first_observation": false,
+      "norad_cat_id": "101609",
+      "previous": null
+    },
+    {
+      "current": "UK",
+      "field": "COUNTRY_CODE",
+      "first_observation": false,
+      "norad_cat_id": "101610",
+      "previous": null
+    },
+    {
+      "current": "2026-12-07",
+      "field": "LAUNCH_DATE",
+      "first_observation": false,
+      "norad_cat_id": "101610",
+      "previous": null
+    },
+    {
+      "current": "AFWTR",
+      "field": "SITE",
+      "first_observation": false,
+      "norad_cat_id": "101610",
+      "previous": null
+    },
+    {
+      "current": "UK",
+      "field": "COUNTRY_CODE",
+      "first_observation": false,
+      "norad_cat_id": "101611",
+      "previous": null
+    },
+    {
+      "current": "2026-12-07",
+      "field": "LAUNCH_DATE",
+      "first_observation": false,
+      "norad_cat_id": "101611",
+      "previous": null
+    },
+    {
+      "current": "AFWTR",
+      "field": "SITE",
+      "first_observation": false,
+      "norad_cat_id": "101611",
+      "previous": null
+    },
+    {
+      "current": "UK",
+      "field": "COUNTRY_CODE",
+      "first_observation": false,
+      "norad_cat_id": "101612",
+      "previous": null
+    },
+    {
+      "current": "2026-12-07",
+      "field": "LAUNCH_DATE",
+      "first_observation": false,
+      "norad_cat_id": "101612",
+      "previous": null
+    },
+    {
+      "current": "AFWTR",
+      "field": "SITE",
+      "first_observation": false,
+      "norad_cat_id": "101612",
+      "previous": null
+    },
+    {
+      "current": "UK",
+      "field": "COUNTRY_CODE",
+      "first_observation": false,
+      "norad_cat_id": "101613",
+      "previous": null
+    },
+    {
+      "current": "2026-12-07",
+      "field": "LAUNCH_DATE",
+      "first_observation": false,
+      "norad_cat_id": "101613",
+      "previous": null
+    },
+    {
+      "current": "AFWTR",
+      "field": "SITE",
+      "first_observation": false,
+      "norad_cat_id": "101613",
+      "previous": null
+    },
+    {
+      "current": "UK",
+      "field": "COUNTRY_CODE",
+      "first_observation": false,
+      "norad_cat_id": "101614",
+      "previous": null
+    },
+    {
+      "current": "2026-12-07",
+      "field": "LAUNCH_DATE",
+      "first_observation": false,
+      "norad_cat_id": "101614",
+      "previous": null
+    },
+    {
+      "current": "AFWTR",
+      "field": "SITE",
+      "first_observation": false,
+      "norad_cat_id": "101614",
+      "previous": null
+    },
+    {
+      "current": "UK",
+      "field": "COUNTRY_CODE",
+      "first_observation": false,
+      "norad_cat_id": "101615",
+      "previous": null
+    },
+    {
+      "current": "2026-12-07",
+      "field": "LAUNCH_DATE",
+      "first_observation": false,
+      "norad_cat_id": "101615",
+      "previous": null
+    },
+    {
+      "current": "AFWTR",
+      "field": "SITE",
+      "first_observation": false,
+      "norad_cat_id": "101615",
+      "previous": null
+    },
+    {
+      "current": "UK",
+      "field": "COUNTRY_CODE",
+      "first_observation": false,
+      "norad_cat_id": "101616",
+      "previous": null
+    },
+    {
+      "current": "2026-12-07",
+      "field": "LAUNCH_DATE",
+      "first_observation": false,
+      "norad_cat_id": "101616",
+      "previous": null
+    },
+    {
+      "current": "AFWTR",
+      "field": "SITE",
+      "first_observation": false,
+      "norad_cat_id": "101616",
+      "previous": null
+    },
+    {
+      "current": "UK",
+      "field": "COUNTRY_CODE",
+      "first_observation": false,
+      "norad_cat_id": "101617",
+      "previous": null
+    },
+    {
+      "current": "2026-12-07",
+      "field": "LAUNCH_DATE",
+      "first_observation": false,
+      "norad_cat_id": "101617",
+      "previous": null
+    },
+    {
+      "current": "AFWTR",
+      "field": "SITE",
+      "first_observation": false,
+      "norad_cat_id": "101617",
+      "previous": null
+    },
+    {
+      "current": "UK",
+      "field": "COUNTRY_CODE",
+      "first_observation": false,
+      "norad_cat_id": "101618",
+      "previous": null
+    },
+    {
+      "current": "2026-12-07",
+      "field": "LAUNCH_DATE",
+      "first_observation": false,
+      "norad_cat_id": "101618",
+      "previous": null
+    },
+    {
+      "current": "AFWTR",
+      "field": "SITE",
+      "first_observation": false,
+      "norad_cat_id": "101618",
+      "previous": null
+    },
+    {
+      "current": "UK",
+      "field": "COUNTRY_CODE",
+      "first_observation": false,
+      "norad_cat_id": "101619",
+      "previous": null
+    },
+    {
+      "current": "2026-12-07",
+      "field": "LAUNCH_DATE",
+      "first_observation": false,
+      "norad_cat_id": "101619",
+      "previous": null
+    },
+    {
+      "current": "AFWTR",
+      "field": "SITE",
+      "first_observation": false,
+      "norad_cat_id": "101619",
+      "previous": null
+    },
+    {
+      "current": "UK",
+      "field": "COUNTRY_CODE",
+      "first_observation": false,
+      "norad_cat_id": "101620",
+      "previous": null
+    },
+    {
+      "current": "2026-12-07",
+      "field": "LAUNCH_DATE",
+      "first_observation": false,
+      "norad_cat_id": "101620",
+      "previous": null
+    },
+    {
+      "current": "AFWTR",
+      "field": "SITE",
+      "first_observation": false,
+      "norad_cat_id": "101620",
+      "previous": null
+    },
+    {
+      "current": "UK",
+      "field": "COUNTRY_CODE",
+      "first_observation": false,
+      "norad_cat_id": "101621",
+      "previous": null
+    },
+    {
+      "current": "2026-12-07",
+      "field": "LAUNCH_DATE",
+      "first_observation": false,
+      "norad_cat_id": "101621",
+      "previous": null
+    },
+    {
+      "current": "AFWTR",
+      "field": "SITE",
+      "first_observation": false,
+      "norad_cat_id": "101621",
+      "previous": null
+    },
+    {
+      "current": "UK",
+      "field": "COUNTRY_CODE",
+      "first_observation": false,
+      "norad_cat_id": "101622",
+      "previous": null
+    },
+    {
+      "current": "2026-12-07",
+      "field": "LAUNCH_DATE",
+      "first_observation": false,
+      "norad_cat_id": "101622",
+      "previous": null
+    },
+    {
+      "current": "AFWTR",
+      "field": "SITE",
+      "first_observation": false,
+      "norad_cat_id": "101622",
+      "previous": null
+    },
+    {
+      "current": "UK",
+      "field": "COUNTRY_CODE",
+      "first_observation": false,
+      "norad_cat_id": "101623",
+      "previous": null
+    },
+    {
+      "current": "2026-12-07",
+      "field": "LAUNCH_DATE",
+      "first_observation": false,
+      "norad_cat_id": "101623",
+      "previous": null
+    },
+    {
+      "current": "AFWTR",
+      "field": "SITE",
+      "first_observation": false,
+      "norad_cat_id": "101623",
+      "previous": null
+    },
+    {
+      "current": "UK",
+      "field": "COUNTRY_CODE",
+      "first_observation": false,
+      "norad_cat_id": "101624",
+      "previous": null
+    },
+    {
+      "current": "2026-12-07",
+      "field": "LAUNCH_DATE",
+      "first_observation": false,
+      "norad_cat_id": "101624",
+      "previous": null
+    },
+    {
+      "current": "AFWTR",
+      "field": "SITE",
+      "first_observation": false,
+      "norad_cat_id": "101624",
+      "previous": null
+    },
+    {
+      "current": "UK",
+      "field": "COUNTRY_CODE",
+      "first_observation": false,
+      "norad_cat_id": "101625",
+      "previous": null
+    },
+    {
+      "current": "2026-12-07",
+      "field": "LAUNCH_DATE",
+      "first_observation": false,
+      "norad_cat_id": "101625",
+      "previous": null
+    },
+    {
+      "current": "AFWTR",
+      "field": "SITE",
+      "first_observation": false,
+      "norad_cat_id": "101625",
+      "previous": null
+    },
+    {
+      "current": "UK",
+      "field": "COUNTRY_CODE",
+      "first_observation": false,
+      "norad_cat_id": "101626",
+      "previous": null
+    },
+    {
+      "current": "2026-12-07",
+      "field": "LAUNCH_DATE",
+      "first_observation": false,
+      "norad_cat_id": "101626",
+      "previous": null
+    },
+    {
+      "current": "AFWTR",
+      "field": "SITE",
+      "first_observation": false,
+      "norad_cat_id": "101626",
+      "previous": null
+    },
+    {
+      "current": "UK",
+      "field": "COUNTRY_CODE",
+      "first_observation": false,
+      "norad_cat_id": "101627",
+      "previous": null
+    },
+    {
+      "current": "2026-12-07",
+      "field": "LAUNCH_DATE",
+      "first_observation": false,
+      "norad_cat_id": "101627",
+      "previous": null
+    },
+    {
+      "current": "AFWTR",
+      "field": "SITE",
+      "first_observation": false,
+      "norad_cat_id": "101627",
+      "previous": null
+    },
+    {
+      "current": "UK",
+      "field": "COUNTRY_CODE",
+      "first_observation": false,
+      "norad_cat_id": "101628",
+      "previous": null
+    },
+    {
+      "current": "2026-12-07",
+      "field": "LAUNCH_DATE",
+      "first_observation": false,
+      "norad_cat_id": "101628",
+      "previous": null
+    },
+    {
+      "current": "AFWTR",
+      "field": "SITE",
+      "first_observation": false,
+      "norad_cat_id": "101628",
+      "previous": null
+    },
+    {
+      "current": "UK",
+      "field": "COUNTRY_CODE",
+      "first_observation": false,
+      "norad_cat_id": "101629",
+      "previous": null
+    },
+    {
+      "current": "2026-12-07",
+      "field": "LAUNCH_DATE",
+      "first_observation": false,
+      "norad_cat_id": "101629",
+      "previous": null
+    },
+    {
+      "current": "AFWTR",
+      "field": "SITE",
+      "first_observation": false,
+      "norad_cat_id": "101629",
+      "previous": null
+    },
+    {
+      "current": "UK",
+      "field": "COUNTRY_CODE",
+      "first_observation": false,
+      "norad_cat_id": "101630",
+      "previous": null
+    },
+    {
+      "current": "2026-12-07",
+      "field": "LAUNCH_DATE",
+      "first_observation": false,
+      "norad_cat_id": "101630",
+      "previous": null
+    },
+    {
+      "current": "AFWTR",
+      "field": "SITE",
+      "first_observation": false,
+      "norad_cat_id": "101630",
+      "previous": null
+    },
+    {
+      "current": "UK",
+      "field": "COUNTRY_CODE",
+      "first_observation": false,
+      "norad_cat_id": "101631",
+      "previous": null
+    },
+    {
+      "current": "2026-12-07",
+      "field": "LAUNCH_DATE",
+      "first_observation": false,
+      "norad_cat_id": "101631",
+      "previous": null
+    },
+    {
+      "current": "AFWTR",
+      "field": "SITE",
+      "first_observation": false,
+      "norad_cat_id": "101631",
+      "previous": null
+    },
+    {
+      "current": "UK",
+      "field": "COUNTRY_CODE",
+      "first_observation": false,
+      "norad_cat_id": "101632",
+      "previous": null
+    },
+    {
+      "current": "2026-12-07",
+      "field": "LAUNCH_DATE",
+      "first_observation": false,
+      "norad_cat_id": "101632",
+      "previous": null
+    },
+    {
+      "current": "AFWTR",
+      "field": "SITE",
+      "first_observation": false,
+      "norad_cat_id": "101632",
+      "previous": null
+    },
+    {
+      "current": "UK",
+      "field": "COUNTRY_CODE",
+      "first_observation": false,
+      "norad_cat_id": "101633",
+      "previous": null
+    },
+    {
+      "current": "2026-12-07",
+      "field": "LAUNCH_DATE",
+      "first_observation": false,
+      "norad_cat_id": "101633",
+      "previous": null
+    },
+    {
+      "current": "AFWTR",
+      "field": "SITE",
+      "first_observation": false,
+      "norad_cat_id": "101633",
+      "previous": null
+    },
+    {
+      "current": "UK",
+      "field": "COUNTRY_CODE",
+      "first_observation": false,
+      "norad_cat_id": "101634",
+      "previous": null
+    },
+    {
+      "current": "2026-12-07",
+      "field": "LAUNCH_DATE",
+      "first_observation": false,
+      "norad_cat_id": "101634",
+      "previous": null
+    },
+    {
+      "current": "AFWTR",
+      "field": "SITE",
+      "first_observation": false,
+      "norad_cat_id": "101634",
+      "previous": null
+    },
+    {
+      "current": "UK",
+      "field": "COUNTRY_CODE",
+      "first_observation": false,
+      "norad_cat_id": "101635",
+      "previous": null
+    },
+    {
+      "current": "2026-12-07",
+      "field": "LAUNCH_DATE",
+      "first_observation": false,
+      "norad_cat_id": "101635",
+      "previous": null
+    },
+    {
+      "current": "AFWTR",
+      "field": "SITE",
+      "first_observation": false,
+      "norad_cat_id": "101635",
+      "previous": null
+    },
+    {
+      "current": "UK",
+      "field": "COUNTRY_CODE",
+      "first_observation": false,
+      "norad_cat_id": "101636",
+      "previous": null
+    },
+    {
+      "current": "2026-12-07",
+      "field": "LAUNCH_DATE",
+      "first_observation": false,
+      "norad_cat_id": "101636",
+      "previous": null
+    },
+    {
+      "current": "AFWTR",
+      "field": "SITE",
+      "first_observation": false,
+      "norad_cat_id": "101636",
+      "previous": null
+    },
+    {
+      "current": "PRC",
+      "field": "COUNTRY_CODE",
+      "first_observation": true,
+      "norad_cat_id": "101644",
+      "previous": null
+    },
+    {
+      "current": "2026-12-11",
+      "field": "LAUNCH_DATE",
+      "first_observation": true,
+      "norad_cat_id": "101644",
+      "previous": null
+    },
+    {
+      "current": "2026-280A",
+      "field": "OBJECT_ID",
+      "first_observation": true,
+      "norad_cat_id": "101644",
+      "previous": null
+    },
+    {
+      "current": "OBJECT A",
+      "field": "OBJECT_NAME",
+      "first_observation": true,
+      "norad_cat_id": "101644",
+      "previous": null
+    },
+    {
+      "current": "PAYLOAD",
+      "field": "OBJECT_TYPE",
+      "first_observation": true,
+      "norad_cat_id": "101644",
+      "previous": null
+    },
+    {
+      "current": "TSC",
+      "field": "SITE",
+      "first_observation": true,
+      "norad_cat_id": "101644",
+      "previous": null
+    },
+    {
+      "current": "0 OBJECT A",
+      "field": "TLE_LINE0",
+      "first_observation": true,
+      "norad_cat_id": "101644",
+      "previous": null
+    },
+    {
+      "current": "PRC",
+      "field": "COUNTRY_CODE",
+      "first_observation": true,
+      "norad_cat_id": "101645",
+      "previous": null
+    },
+    {
+      "current": "2026-12-11",
+      "field": "LAUNCH_DATE",
+      "first_observation": true,
+      "norad_cat_id": "101645",
+      "previous": null
+    },
+    {
+      "current": "2026-280B",
+      "field": "OBJECT_ID",
+      "first_observation": true,
+      "norad_cat_id": "101645",
+      "previous": null
+    },
+    {
+      "current": "CZ-4C R/B",
+      "field": "OBJECT_NAME",
+      "first_observation": true,
+      "norad_cat_id": "101645",
+      "previous": null
+    },
+    {
+      "current": "ROCKET BODY",
+      "field": "OBJECT_TYPE",
+      "first_observation": true,
+      "norad_cat_id": "101645",
+      "previous": null
+    },
+    {
+      "current": "TSC",
+      "field": "SITE",
+      "first_observation": true,
+      "norad_cat_id": "101645",
+      "previous": null
+    },
+    {
+      "current": "0 CZ-4C R/B",
+      "field": "TLE_LINE0",
+      "first_observation": true,
+      "norad_cat_id": "101645",
+      "previous": null
+    },
+    {
+      "current": "2026-281A",
+      "field": "OBJECT_ID",
+      "first_observation": true,
+      "norad_cat_id": "101646",
+      "previous": null
+    },
+    {
+      "current": "TBA - TO BE ASSIGNED",
+      "field": "OBJECT_NAME",
+      "first_observation": true,
+      "norad_cat_id": "101646",
+      "previous": null
+    },
+    {
+      "current": "PAYLOAD",
+      "field": "OBJECT_TYPE",
+      "first_observation": true,
+      "norad_cat_id": "101646",
+      "previous": null
+    },
+    {
+      "current": "0 TBA - TO BE ASSIGNED",
+      "field": "TLE_LINE0",
+      "first_observation": true,
+      "norad_cat_id": "101646",
+      "previous": null
+    },
+    {
+      "current": "2026-281B",
+      "field": "OBJECT_ID",
+      "first_observation": true,
+      "norad_cat_id": "101648",
+      "previous": null
+    },
+    {
+      "current": "TBA - TO BE ASSIGNED",
+      "field": "OBJECT_NAME",
+      "first_observation": true,
+      "norad_cat_id": "101648",
+      "previous": null
+    },
+    {
+      "current": "PAYLOAD",
+      "field": "OBJECT_TYPE",
+      "first_observation": true,
+      "norad_cat_id": "101648",
+      "previous": null
+    },
+    {
+      "current": "0 TBA - TO BE ASSIGNED",
+      "field": "TLE_LINE0",
+      "first_observation": true,
+      "norad_cat_id": "101648",
+      "previous": null
+    },
+    {
+      "current": "2026-281C",
+      "field": "OBJECT_ID",
+      "first_observation": true,
+      "norad_cat_id": "101649",
+      "previous": null
+    },
+    {
+      "current": "TBA - TO BE ASSIGNED",
+      "field": "OBJECT_NAME",
+      "first_observation": true,
+      "norad_cat_id": "101649",
+      "previous": null
+    },
+    {
+      "current": "PAYLOAD",
+      "field": "OBJECT_TYPE",
+      "first_observation": true,
+      "norad_cat_id": "101649",
+      "previous": null
+    },
+    {
+      "current": "0 TBA - TO BE ASSIGNED",
+      "field": "TLE_LINE0",
+      "first_observation": true,
+      "norad_cat_id": "101649",
+      "previous": null
+    },
+    {
+      "current": "2026-281D",
+      "field": "OBJECT_ID",
+      "first_observation": true,
+      "norad_cat_id": "101650",
+      "previous": null
+    },
+    {
+      "current": "TBA - TO BE ASSIGNED",
+      "field": "OBJECT_NAME",
+      "first_observation": true,
+      "norad_cat_id": "101650",
+      "previous": null
+    },
+    {
+      "current": "PAYLOAD",
+      "field": "OBJECT_TYPE",
+      "first_observation": true,
+      "norad_cat_id": "101650",
+      "previous": null
+    },
+    {
+      "current": "0 TBA - TO BE ASSIGNED",
+      "field": "TLE_LINE0",
+      "first_observation": true,
+      "norad_cat_id": "101650",
+      "previous": null
+    }
+  ],
+  "date": "2026-12-13",
+  "decay_messages": [
+    {
+      "COUNTRY": "US",
+      "DECAY_EPOCH": "2026-12-11 0:00:00",
+      "INTLDES": "2023-147J",
+      "MSG_EPOCH": "2026-12-12 00:14:00",
+      "MSG_TYPE": "Historical",
+      "NORAD_CAT_ID": "57921",
+      "OBJECT_ID": "2023-147J",
+      "OBJECT_NAME": "STARLINK-30492",
+      "OBJECT_NUMBER": "57921",
+      "PRECEDENCE": "2",
+      "RCS": "0",
+      "RCS_SIZE": "LARGE",
+      "SOURCE": "decay_msg"
+    },
+    {
+      "COUNTRY": "US",
+      "DECAY_EPOCH": "2026-12-12 0:00:00",
+      "INTLDES": "2023-211F",
+      "MSG_EPOCH": "2026-12-12 14:47:00",
+      "MSG_TYPE": "Historical",
+      "NORAD_CAT_ID": "58672",
+      "OBJECT_ID": "2023-211F",
+      "OBJECT_NAME": "STARLINK-31104",
+      "OBJECT_NUMBER": "58672",
+      "PRECEDENCE": "2",
+      "RCS": "0",
+      "RCS_SIZE": "LARGE",
+      "SOURCE": "decay_msg"
+    },
+    {
+      "COUNTRY": "US",
+      "DECAY_EPOCH": "2026-12-12 0:00:00",
+      "INTLDES": "2020-019R",
+      "MSG_EPOCH": "2026-12-12 19:27:00",
+      "MSG_TYPE": "Historical",
+      "NORAD_CAT_ID": "45375",
+      "OBJECT_ID": "2020-019R",
+      "OBJECT_NAME": "STARLINK-1302",
+      "OBJECT_NUMBER": "45375",
+      "PRECEDENCE": "2",
+      "RCS": "0",
+      "RCS_SIZE": "LARGE",
+      "SOURCE": "decay_msg"
+    }
+  ],
+  "fields": [
+    "COUNTRY_CODE",
+    "DECAY_DATE",
+    "LAUNCH_DATE",
+    "OBJECT_ID",
+    "OBJECT_NAME",
+    "OBJECT_TYPE",
+    "RCS_SIZE",
+    "SITE",
+    "TLE_LINE0"
+  ],
+  "observation_lag_days": 0,
+  "observed_at_utc": "2026-12-13T13:29:16Z",
+  "satcat_changes": [],
+  "schema": "rso-annotations-v2",
+  "source": "space-track.org",
+  "tip_messages": [
+    {
+      "DECAY_EPOCH": "2026-12-11 20:03:00",
+      "DIRECTION": "ascending",
+      "HIGH_INTEREST": "N",
+      "ID": "68143",
+      "INCL": "43",
+      "INSERT_EPOCH": "2026-12-12 00:16:21",
+      "LAT": "-39.5",
+      "LON": "35.3",
+      "MSG_EPOCH": "2026-12-12 00:12:00",
+      "NEXT_REPORT": "0",
+      "NORAD_CAT_ID": "57921",
+      "OBJECT_NUMBER": "57921",
+      "REV": "17926",
+      "WINDOW": "1"
+    },
+    {
+      "DECAY_EPOCH": "2026-12-15 01:53:00",
+      "DIRECTION": "ascending",
+      "HIGH_INTEREST": "N",
+      "ID": "68144",
+      "INCL": "53.1",
+      "INSERT_EPOCH": "2026-12-12 02:57:22",
+      "LAT": "19.1",
+      "LON": "320.8",
+      "MSG_EPOCH": "2026-12-12 02:53:00",
+      "NEXT_REPORT": "48",
+      "NORAD_CAT_ID": "48586",
+      "OBJECT_NUMBER": "48586",
+      "REV": "30814",
+      "WINDOW": "840"
+    },
+    {
+      "DECAY_EPOCH": "2026-12-12 15:28:00",
+      "DIRECTION": "ascending",
+      "HIGH_INTEREST": "N",
+      "ID": "68145",
+      "INCL": "53",
+      "INSERT_EPOCH": "2026-12-12 03:46:55",
+      "LAT": "-50.8",
+      "LON": "187.3",
+      "MSG_EPOCH": "2026-12-12 03:38:00",
+      "NEXT_REPORT": "6",
+      "NORAD_CAT_ID": "45375",
+      "OBJECT_NUMBER": "45375",
+      "REV": "37374",
+      "WINDOW": "120"
+    },
+    {
+      "DECAY_EPOCH": "2026-12-14 06:58:00",
+      "DIRECTION": "ascending",
+      "HIGH_INTEREST": "N",
+      "ID": "68146",
+      "INCL": "53.1",
+      "INSERT_EPOCH": "2026-12-12 08:56:28",
+      "LAT": "-41.2",
+      "LON": "43.9",
+      "MSG_EPOCH": "2026-12-12 08:45:00",
+      "NEXT_REPORT": "24",
+      "NORAD_CAT_ID": "48566",
+      "OBJECT_NUMBER": "48566",
+      "REV": "30800",
+      "WINDOW": "540"
+    },
+    {
+      "DECAY_EPOCH": "2026-12-12 14:09:00",
+      "DIRECTION": "ascending",
+      "HIGH_INTEREST": "N",
+      "ID": "68147",
+      "INCL": "53",
+      "INSERT_EPOCH": "2026-12-12 09:16:36",
+      "LAT": "-33.6",
+      "LON": "244.4",
+      "MSG_EPOCH": "2026-12-12 09:09:00",
+      "NEXT_REPORT": "2",
+      "NORAD_CAT_ID": "45375",
+      "OBJECT_NUMBER": "45375",
+      "REV": "37373",
+      "WINDOW": "60"
+    },
+    {
+      "DECAY_EPOCH": "2026-12-14 10:34:00",
+      "DIRECTION": "descending",
+      "HIGH_INTEREST": "N",
+      "ID": "68148",
+      "INCL": "53",
+      "INSERT_EPOCH": "2026-12-12 10:16:35",
+      "LAT": "12.7",
+      "LON": "42.6",
+      "MSG_EPOCH": "2026-12-12 10:07:00",
+      "NEXT_REPORT": "24",
+      "NORAD_CAT_ID": "45675",
+      "OBJECT_NUMBER": "45675",
+      "REV": "36278",
+      "WINDOW": "660"
+    },
+    {
+      "DECAY_EPOCH": "2026-12-15 12:16:00",
+      "DIRECTION": "descending",
+      "HIGH_INTEREST": "N",
+      "ID": "68149",
+      "INCL": "53.2",
+      "INSERT_EPOCH": "2026-12-12 11:36:21",
+      "LAT": "41.7",
+      "LON": "39.8",
+      "MSG_EPOCH": "2026-12-12 11:32:00",
+      "NEXT_REPORT": "48",
+      "NORAD_CAT_ID": "48604",
+      "OBJECT_NUMBER": "48604",
+      "REV": "30948",
+      "WINDOW": "900"
+    },
+    {
+      "DECAY_EPOCH": "2026-12-12 14:09:00",
+      "DIRECTION": "ascending",
+      "HIGH_INTEREST": "N",
+      "ID": "68150",
+      "INCL": "53",
+      "INSERT_EPOCH": "2026-12-12 12:06:23",
+      "LAT": "-33.6",
+      "LON": "244.4",
+      "MSG_EPOCH": "2026-12-12 11:57:00",
+      "NEXT_REPORT": "0",
+      "NORAD_CAT_ID": "45375",
+      "OBJECT_NUMBER": "45375",
+      "REV": "37373",
+      "WINDOW": "60"
+    },
+    {
+      "DECAY_EPOCH": "2026-12-12 10:03:00",
+      "DIRECTION": "ascending",
+      "HIGH_INTEREST": "N",
+      "ID": "68151",
+      "INCL": "43",
+      "INSERT_EPOCH": "2026-12-12 14:46:32",
+      "LAT": "-18.5",
+      "LON": "199.3",
+      "MSG_EPOCH": "2026-12-12 14:44:00",
+      "NEXT_REPORT": "0",
+      "NORAD_CAT_ID": "58672",
+      "OBJECT_NUMBER": "58672",
+      "REV": "16796",
+      "WINDOW": "1"
+    },
+    {
+      "DECAY_EPOCH": "2026-12-16 16:16:00",
+      "DIRECTION": "descending",
+      "HIGH_INTEREST": "N",
+      "ID": "68152",
+      "INCL": "97.4",
+      "INSERT_EPOCH": "2026-12-12 18:46:33",
+      "LAT": "-64.4",
+      "LON": "135.6",
+      "MSG_EPOCH": "2026-12-12 18:38:00",
+      "NEXT_REPORT": "72",
+      "NORAD_CAT_ID": "66176",
+      "OBJECT_NUMBER": "66176",
+      "REV": "6503",
+      "WINDOW": "1080"
+    },
+    {
+      "DECAY_EPOCH": "2026-12-16 19:56:00",
+      "DIRECTION": "ascending",
+      "HIGH_INTEREST": "N",
+      "ID": "68153",
+      "INCL": "97.3",
+      "INSERT_EPOCH": "2026-12-12 19:06:46",
+      "LAT": "40.3",
+      "LON": "217.3",
+      "MSG_EPOCH": "2026-12-12 19:03:00",
+      "NEXT_REPORT": "72",
+      "NORAD_CAT_ID": "65599",
+      "OBJECT_NUMBER": "65599",
+      "REV": "7106",
+      "WINDOW": "1140"
+    },
+    {
+      "DECAY_EPOCH": "2026-12-12 15:07:00",
+      "DIRECTION": "ascending",
+      "HIGH_INTEREST": "N",
+      "ID": "68154",
+      "INCL": "53",
+      "INSERT_EPOCH": "2026-12-12 19:36:33",
+      "LAT": "-28.5",
+      "LON": "102.2",
+      "MSG_EPOCH": "2026-12-12 19:24:00",
+      "NEXT_REPORT": "0",
+      "NORAD_CAT_ID": "45375",
+      "OBJECT_NUMBER": "45375",
+      "REV": "37373",
+      "WINDOW": "1"
+    },
+    {
+      "DECAY_EPOCH": "2026-12-13 15:37:00",
+      "DIRECTION": "ascending",
+      "HIGH_INTEREST": "N",
+      "ID": "68155",
+      "INCL": "53",
+      "INSERT_EPOCH": "2026-12-12 21:06:35",
+      "LAT": "-11.3",
+      "LON": "350.5",
+      "MSG_EPOCH": "2026-12-12 20:55:00",
+      "NEXT_REPORT": "12",
+      "NORAD_CAT_ID": "45675",
+      "OBJECT_NUMBER": "45675",
+      "REV": "36265",
+      "WINDOW": "180"
+    },
+    {
+      "DECAY_EPOCH": "2026-12-16 15:45:00",
+      "DIRECTION": "descending",
+      "HIGH_INTEREST": "N",
+      "ID": "68156",
+      "INCL": "97.4",
+      "INSERT_EPOCH": "2026-12-12 21:26:26",
+      "LAT": "14.2",
+      "LON": "309.8",
+      "MSG_EPOCH": "2026-12-12 21:14:00",
+      "NEXT_REPORT": "48",
+      "NORAD_CAT_ID": "66176",
+      "OBJECT_NUMBER": "66176",
+      "REV": "6503",
+      "WINDOW": "1080"
+    },
+    {
+      "DECAY_EPOCH": "2026-12-14 18:46:00",
+      "DIRECTION": "ascending",
+      "HIGH_INTEREST": "N",
+      "ID": "68157",
+      "INCL": "53.1",
+      "INSERT_EPOCH": "2026-12-12 23:48:24",
+      "LAT": "-24.3",
+      "LON": "104.3",
+      "MSG_EPOCH": "2026-12-12 23:36:00",
+      "NEXT_REPORT": "24",
+      "NORAD_CAT_ID": "48586",
+      "OBJECT_NUMBER": "48586",
+      "REV": "30809",
+      "WINDOW": "480"
+    }
+  ],
+  "window_end_utc": "2026-12-13T00:00:00Z",
+  "window_start_utc": "2026-12-12T00:00:00Z"
+}
