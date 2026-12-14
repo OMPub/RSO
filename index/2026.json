@@ -7800,8 +7800,6 @@
       "leo": 30743,
       "meo": 3704
     },
-    "catalog_url": "https://raw.githubusercontent.com/OMPub/RSO/node/data/2026/12/12/catalog.json.gz",
-    "catalog_url_kind": "catalog_gz",
     "compressed_bytes": 11683129,
     "content_schema": "rso-core-v1",
     "content_sha256": "a47d33e347f0b37090c49d320b5e57b2db164d241a7350fca71be9c6f45e9c18",
@@ -7855,6 +7853,41 @@
       "debris": 12507,
       "payload": 20285,
       "rocket": 2303,
+      "tba": 0,
+      "unknown": 1221
+    }
+  },
+  {
+    "anno_summary": {
+      "decay_notices": 8,
+      "directory_changes": 22,
+      "tip_count": 18
+    },
+    "band_counts": {
+      "geo": 1863,
+      "leo": 30748,
+      "meo": 3704
+    },
+    "catalog_url": "https://raw.githubusercontent.com/OMPub/RSO/node/data/2026/12/14/catalog.json.gz",
+    "catalog_url_kind": "catalog_gz",
+    "compressed_bytes": 11667702,
+    "content_schema": "rso-core-v1",
+    "content_sha256": "1379f18a69e0ce819e0d6a8b6b7b4c00fe0437e411b1073afdd41a75ad1df5c3",
+    "date": "2026-12-14",
+    "delta": {
+      "decayed": 0,
+      "new": 0,
+      "updated": 30460
+    },
+    "object_count": 70072,
+    "on_orbit_count": 36315,
+    "provenance": "rolling_gp_history_delta",
+    "reentered_count": 33757,
+    "sha256": "806cc4e2a7b32c85041cc18a9ea8b2fb6f5effbeaac56d5c665961f11c747d5b",
+    "type_counts": {
+      "debris": 12507,
+      "payload": 20285,
+      "rocket": 2302,
       "tba": 0,
       "unknown": 1221
     }
