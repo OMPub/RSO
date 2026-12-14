@@ -10752,8 +10752,8 @@
     }
   ],
   "fromBlock": 11026268,
-  "indexedAt": "2026-12-12T15:35:58Z",
-  "latestChainBlock": 12323167,
+  "indexedAt": "2026-12-14T15:40:59Z",
+  "latestChainBlock": 12336803,
   "network": "sepolia",
   "profileURI": "https://om.pub/rso/doc-chain",
   "schema": "rso-docchain-index-v1",
@@ -10762,5 +10762,5 @@
     "2026-06-07",
     "2026-06-08"
   ],
-  "toBlock": 12323155
+  "toBlock": 12336791
 }
