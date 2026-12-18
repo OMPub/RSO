@@ -1,0 +1,25 @@
+{
+  "asset_name": "rso-archive-2026-12-18.tar.gz",
+  "bundle_bytes": 11575206,
+  "bundle_sha256": "531851639c9a5600e29185a1e0cbfcffffac84292a98b5b597c4b1615b99051c",
+  "catalog_sha256": "f263fa8f70bb89e93ffa4ef8fbdfdf2de255d5fde223930217c88420c61f5f3e",
+  "date": "2026-12-18",
+  "destinations": {
+    "arweave": {
+      "bundle_sha256": "531851639c9a5600e29185a1e0cbfcffffac84292a98b5b597c4b1615b99051c",
+      "error": "Arweave wallet 0M5DwTnTNoSMjNY-iphmO5Se-8acobq_hD4pRazNPms has 26765423793 winston, below required reward 123484639477",
+      "failed_at": "2026-12-18T05:23:53Z",
+      "status": "failed"
+    },
+    "github_release": {
+      "asset_name": "rso-archive-2026-12-18.tar.gz",
+      "asset_url": "https://github.com/OMPub/RSO/releases/download/rso-archive-2026-12-18/rso-archive-2026-12-18.tar.gz",
+      "release_url": "https://github.com/OMPub/RSO/releases/tag/rso-archive-2026-12-18",
+      "repo": "OMPub/RSO",
+      "status": "created",
+      "tag": "rso-archive-2026-12-18"
+    }
+  },
+  "manifest_sha256": "b724e0b4ca1717532d9511310942b9013ad7a1df8950846bbfd8533c53601f58",
+  "updated_at": "2026-12-18T05:23:53Z"
+}
