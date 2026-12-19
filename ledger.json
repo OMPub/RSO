@@ -10638,6 +10638,7 @@
     },
     "annotations_sha256": "635c89b8e13def375df35b196276ee78244174314562978770c4fa7c3b921c96",
     "archived_at": "2026-12-19T05:13:11.788271+00:00",
+    "asset_url": "https://github.com/OMPub/RSO/releases/download/rso-archive-2026-12-19/rso-archive-2026-12-19.tar.gz",
     "band_counts": {
       "geo": 1863,
       "leo": 30765,
@@ -10645,6 +10646,7 @@
     },
     "base_snapshot_date": "2026-12-18",
     "base_snapshot_sha256": "f263fa8f70bb89e93ffa4ef8fbdfdf2de255d5fde223930217c88420c61f5f3e",
+    "bundle_sha256": "83cdfd946b9e713654b294fba0759eb0fe2203be3396fdac5fde2f82d97bd091",
     "compressed_bytes": 11628318,
     "conjunctions_sha256": "08d918b806f922c69298ce22b53b9875281fc70caad5ec30c71443587b35e387",
     "content_schema": "rso-core-v1",
