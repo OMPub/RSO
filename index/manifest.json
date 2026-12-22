@@ -2,45 +2,45 @@
   "branch": "node",
   "chunks": [
     {
-      "count": 246,
+      "count": 247,
       "first": "2026-04-20",
-      "last": "2026-12-21",
+      "last": "2026-12-22",
       "path": "index/2026.json",
-      "sha256": "1551db11da57d7bc7c967fb8b02ecdaebba634941e077ac834ebb44d6c13844f",
+      "sha256": "348b63ab6aadbe30581542e4698bce3f8891a6a76d0307affa19d02a58d38ea9",
       "year": "2026"
     }
   ],
-  "day_count": 246,
+  "day_count": 247,
   "first": "2026-04-20",
-  "generated_at_utc": "2026-12-21T05:42:07Z",
-  "latest": "2026-12-21",
+  "generated_at_utc": "2026-12-22T06:46:45Z",
+  "latest": "2026-12-22",
   "latestEntry": {
     "anno_summary": {
-      "decay_notices": 11,
-      "directory_changes": 54,
-      "tip_count": 16
+      "decay_notices": 1,
+      "directory_changes": 4,
+      "tip_count": 4
     },
     "band_counts": {
       "geo": 1863,
       "leo": 30765,
       "meo": 3704
     },
-    "catalog_url": "https://raw.githubusercontent.com/OMPub/RSO/node/data/2026/12/21/catalog.json.gz",
+    "catalog_url": "https://raw.githubusercontent.com/OMPub/RSO/node/data/2026/12/22/catalog.json.gz",
     "catalog_url_kind": "catalog_gz",
-    "compressed_bytes": 11661286,
+    "compressed_bytes": 11700310,
     "content_schema": "rso-core-v1",
-    "content_sha256": "752c3074069ef7279b07c1378b40b291eb25d0b2488eb768f093f2b83b7baefe",
-    "date": "2026-12-21",
+    "content_sha256": "447fd06db9cb4e430ffe5b9981ababd147f639b35ae42ea8d200b270818bc8a7",
+    "date": "2026-12-22",
     "delta": {
       "decayed": 0,
       "new": 0,
-      "updated": 31026
+      "updated": 29736
     },
     "object_count": 70098,
     "on_orbit_count": 36332,
     "provenance": "rolling_gp_history_delta",
     "reentered_count": 33766,
-    "sha256": "942a32425228e4645d1c91c06b2d8070380549e0f9efd142e85e219da111d6ba",
+    "sha256": "2c603f75897892494abaa89f4a704ccee42ae8b638ff662ef3b1be321ceabb02",
     "type_counts": {
       "debris": 12515,
       "payload": 20290,
