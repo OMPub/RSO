@@ -2,49 +2,49 @@
   "branch": "node",
   "chunks": [
     {
-      "count": 248,
+      "count": 249,
       "first": "2026-04-20",
-      "last": "2026-12-23",
+      "last": "2026-12-24",
       "path": "index/2026.json",
-      "sha256": "2147c647d695271a0a10937e905815f65d596bbcfde3e46758e730a44784323c",
+      "sha256": "132bd2fdef57ebb04720e69490c317c1cd1799c7c319aed19a336e92291d089b",
       "year": "2026"
     }
   ],
-  "day_count": 248,
+  "day_count": 249,
   "first": "2026-04-20",
-  "generated_at_utc": "2026-12-23T06:02:55Z",
-  "latest": "2026-12-23",
+  "generated_at_utc": "2026-12-24T06:06:23Z",
+  "latest": "2026-12-24",
   "latestEntry": {
     "anno_summary": {
-      "decay_notices": 2,
-      "directory_changes": 53,
-      "tip_count": 6
+      "decay_notices": 1,
+      "directory_changes": 41,
+      "tip_count": 15
     },
     "band_counts": {
       "geo": 1863,
-      "leo": 30777,
+      "leo": 30800,
       "meo": 3704
     },
-    "catalog_url": "https://raw.githubusercontent.com/OMPub/RSO/node/data/2026/12/23/catalog.json.gz",
+    "catalog_url": "https://raw.githubusercontent.com/OMPub/RSO/node/data/2026/12/24/catalog.json.gz",
     "catalog_url_kind": "catalog_gz",
-    "compressed_bytes": 11709642,
+    "compressed_bytes": 11704055,
     "content_schema": "rso-core-v1",
-    "content_sha256": "c78663d6afd05f095adfc5f451806f067727ebd4c06a8d9d3c6a79253e0f4a25",
-    "date": "2026-12-23",
+    "content_sha256": "83d24ad3d71f686caef93085556b2131c0a4a16b2ce5f0002fdb1f94d8fd70ad",
+    "date": "2026-12-24",
     "delta": {
       "decayed": 0,
-      "new": 12,
-      "updated": 30118
+      "new": 24,
+      "updated": 29007
     },
-    "object_count": 70110,
-    "on_orbit_count": 36344,
+    "object_count": 70134,
+    "on_orbit_count": 36367,
     "provenance": "rolling_gp_history_delta",
-    "reentered_count": 33766,
-    "sha256": "e811c631fdfd87cb26ad9dbf6b25c045891639a67d7ba6a285aa3eccb18af9f6",
+    "reentered_count": 33767,
+    "sha256": "4ece4102782d86ebca9a7cc9238ee6dab4f3c2d19349f7bdcc14b3b010b3741b",
     "type_counts": {
       "debris": 12515,
-      "payload": 20301,
-      "rocket": 2307,
+      "payload": 20323,
+      "rocket": 2308,
       "tba": 0,
       "unknown": 1221
     }
