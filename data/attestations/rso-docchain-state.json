@@ -4607,26 +4607,44 @@
       "submissionStatus": "signed",
       "updatedAt": "2026-12-31T06:22:29Z",
       "uri": "data:application/vnd.ompub.rso.publication-locator.v1+json;base64,eyJidW5kbGVTaGEyNTYiOiJmYjkwYTNmNTU2ODA2MDJkYTBhYWYxZmM4NTgzNTQ4ZjQ0YTEzYTZmZDM2YTBmMTQ3YzU5MmE1M2E1MzBlMDhlIiwibG9jYXRpb25zIjpbImh0dHBzOi8vZ2l0aHViLmNvbS9PTVB1Yi9SU08vcmVsZWFzZXMvZG93bmxvYWQvcnNvLWFyY2hpdmUtMjAyNi0xMi0zMS9yc28tYXJjaGl2ZS0yMDI2LTEyLTMxLnRhci5neiJdLCJub2RlSWQiOiJnaXRodWI6b21wdWIvcnNvIn0="
+    },
+    {
+      "artifactId": "fa4b0daf2487655f6cb2c499603fbe9e3519c8050bd2961881aca942d9eca4b7",
+      "attester": "0x226db9fe9ed3eb91baeccb081f4505a799e4e376",
+      "blockHash": "0x466710bfe6c3e02fbdb5152157987134d23629177564f541e02c41ff096f0df5",
+      "chainId": 11155111,
+      "contentHash": "0xa09e51360fa0ba997653797b35fa73a0bfd76fba9036ce63ad4f1d5265933748",
+      "contractAddress": "0x867fcc4f0339009043e9f6e554dd516bcf1bcaa9",
+      "date": "2027-01-01",
+      "docRef": 20270101000000,
+      "latestSignedPath": "data/attestations/signed/2027-01-01.json",
+      "onBehalfOf": "0x0000000000000000000000000000000000000000",
+      "parentHash": "0x99b81e09f2c01ab2fe8c33ad7ba13592a6eefc6cc26c6c5f51cc22ef84eafad4",
+      "signature": "0xfb08f29d2cd301a926786e7a398180e087c6944f87d9a38682db449eaadac34818aad4aa7c05a37cffa66197bcbb151aa41c47aca91aff1a1f231f37ca04dc0f1c",
+      "signedPath": "data/attestations/signed/2027-01-01/fa4b0daf2487655f6cb2c499603fbe9e3519c8050bd2961881aca942d9eca4b7.json",
+      "submissionStatus": "signed",
+      "updatedAt": "2027-01-01T06:55:36Z",
+      "uri": "data:application/vnd.ompub.rso.publication-locator.v1+json;base64,eyJidW5kbGVTaGEyNTYiOiJhMDMxNDg0YjU1ODcxYzgyMTgxOGVhMDJkNTVmYzdkNGUzZWY5M2YzMzEyMTgyMzc0NDg0NTA3N2M5MWNkZjhkIiwibG9jYXRpb25zIjpbImh0dHBzOi8vZ2l0aHViLmNvbS9PTVB1Yi9SU08vcmVsZWFzZXMvZG93bmxvYWQvcnNvLWFyY2hpdmUtMjAyNy0wMS0wMS9yc28tYXJjaGl2ZS0yMDI3LTAxLTAxLnRhci5neiJdLCJub2RlSWQiOiJnaXRodWI6b21wdWIvcnNvIn0="
     }
   ],
   "latest": {
-    "artifactId": "961f8e4b34f09bfb3abc2b8a9953fa6903cf823edc70567d35a6b44fff651768",
+    "artifactId": "fa4b0daf2487655f6cb2c499603fbe9e3519c8050bd2961881aca942d9eca4b7",
     "attester": "0x226db9fe9ed3eb91baeccb081f4505a799e4e376",
-    "blockHash": "0x99b81e09f2c01ab2fe8c33ad7ba13592a6eefc6cc26c6c5f51cc22ef84eafad4",
+    "blockHash": "0x466710bfe6c3e02fbdb5152157987134d23629177564f541e02c41ff096f0df5",
     "chainId": 11155111,
-    "contentHash": "0x436c06242c397bc6633ce9701c5bb222c4467e38135b5d54a81322cf4c10c364",
+    "contentHash": "0xa09e51360fa0ba997653797b35fa73a0bfd76fba9036ce63ad4f1d5265933748",
     "contractAddress": "0x867fcc4f0339009043e9f6e554dd516bcf1bcaa9",
-    "date": "2026-12-31",
-    "docRef": 20261231000000,
-    "latestSignedPath": "data/attestations/signed/2026-12-31.json",
+    "date": "2027-01-01",
+    "docRef": 20270101000000,
+    "latestSignedPath": "data/attestations/signed/2027-01-01.json",
     "onBehalfOf": "0x0000000000000000000000000000000000000000",
-    "parentHash": "0x8059c19cb327c27382313c2c857bff75d14c4e89cfa142996750d03160d15b59",
-    "signature": "0x67cbd26007ebec07198d6edafddf1a7a020cbea7dfaa6636d7d4729de42f39d04b659bc6639ab475921ef3bdfff232f7cc49247787fcefe9499d419bdf9c3b7a1b",
-    "signedPath": "data/attestations/signed/2026-12-31/961f8e4b34f09bfb3abc2b8a9953fa6903cf823edc70567d35a6b44fff651768.json",
+    "parentHash": "0x99b81e09f2c01ab2fe8c33ad7ba13592a6eefc6cc26c6c5f51cc22ef84eafad4",
+    "signature": "0xfb08f29d2cd301a926786e7a398180e087c6944f87d9a38682db449eaadac34818aad4aa7c05a37cffa66197bcbb151aa41c47aca91aff1a1f231f37ca04dc0f1c",
+    "signedPath": "data/attestations/signed/2027-01-01/fa4b0daf2487655f6cb2c499603fbe9e3519c8050bd2961881aca942d9eca4b7.json",
     "submissionStatus": "signed",
-    "updatedAt": "2026-12-31T06:22:29Z",
-    "uri": "data:application/vnd.ompub.rso.publication-locator.v1+json;base64,eyJidW5kbGVTaGEyNTYiOiJmYjkwYTNmNTU2ODA2MDJkYTBhYWYxZmM4NTgzNTQ4ZjQ0YTEzYTZmZDM2YTBmMTQ3YzU5MmE1M2E1MzBlMDhlIiwibG9jYXRpb25zIjpbImh0dHBzOi8vZ2l0aHViLmNvbS9PTVB1Yi9SU08vcmVsZWFzZXMvZG93bmxvYWQvcnNvLWFyY2hpdmUtMjAyNi0xMi0zMS9yc28tYXJjaGl2ZS0yMDI2LTEyLTMxLnRhci5neiJdLCJub2RlSWQiOiJnaXRodWI6b21wdWIvcnNvIn0="
+    "updatedAt": "2027-01-01T06:55:36Z",
+    "uri": "data:application/vnd.ompub.rso.publication-locator.v1+json;base64,eyJidW5kbGVTaGEyNTYiOiJhMDMxNDg0YjU1ODcxYzgyMTgxOGVhMDJkNTVmYzdkNGUzZWY5M2YzMzEyMTgyMzc0NDg0NTA3N2M5MWNkZjhkIiwibG9jYXRpb25zIjpbImh0dHBzOi8vZ2l0aHViLmNvbS9PTVB1Yi9SU08vcmVsZWFzZXMvZG93bmxvYWQvcnNvLWFyY2hpdmUtMjAyNy0wMS0wMS9yc28tYXJjaGl2ZS0yMDI3LTAxLTAxLnRhci5neiJdLCJub2RlSWQiOiJnaXRodWI6b21wdWIvcnNvIn0="
   },
   "schema": "rso-docchain-node-state-v1",
-  "updatedAt": "2026-12-31T06:22:29Z"
+  "updatedAt": "2027-01-01T06:55:36Z"
 }
