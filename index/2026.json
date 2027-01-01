@@ -8394,8 +8394,6 @@
       "leo": 30855,
       "meo": 3706
     },
-    "catalog_url": "https://raw.githubusercontent.com/OMPub/RSO/node/data/2026/12/30/catalog.json.gz",
-    "catalog_url_kind": "catalog_gz",
     "compressed_bytes": 11670168,
     "content_schema": "rso-core-v1",
     "content_sha256": "0b682e2c4e48e613f539256dde9e60e0ec41c590f76c7cf1c63e4347cce65ef2",
