@@ -33,5 +33,40 @@
       "tba": 0,
       "unknown": 1221
     }
+  },
+  {
+    "anno_summary": {
+      "decay_notices": 37,
+      "directory_changes": 16,
+      "tip_count": 66
+    },
+    "band_counts": {
+      "geo": 1863,
+      "leo": 30864,
+      "meo": 3707
+    },
+    "catalog_url": "https://raw.githubusercontent.com/OMPub/RSO/node/data/2027/01/02/catalog.json.gz",
+    "catalog_url_kind": "catalog_gz",
+    "compressed_bytes": 11741716,
+    "content_schema": "rso-core-v1",
+    "content_sha256": "26d99fc8c191da6329cfd8356dbc451659edc532584cb167c1281c8a6bd3842f",
+    "date": "2027-01-02",
+    "delta": {
+      "decayed": 1,
+      "new": 0,
+      "updated": 29327
+    },
+    "object_count": 70232,
+    "on_orbit_count": 36434,
+    "provenance": "rolling_gp_history_delta",
+    "reentered_count": 33798,
+    "sha256": "be3f4c336ee4961034470be6244dd46967a254eae72e5a22888c19af4b6b77b3",
+    "type_counts": {
+      "debris": 12519,
+      "payload": 20381,
+      "rocket": 2313,
+      "tba": 0,
+      "unknown": 1221
+    }
   }
 ]
