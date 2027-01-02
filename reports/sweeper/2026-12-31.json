@@ -1,9 +1,10 @@
 {
   "date": "2026-12-31",
-  "finishedAt": "2027-01-01T08:12:47Z",
+  "finishedAt": "2027-01-02T07:42:20Z",
+  "firstStartedAt": "2027-01-01T08:12:47Z",
   "operatorSource": "github-forks:OMPub/RSO",
   "operators": [],
   "schema": "rso-sweeper-date-report-v1",
-  "startedAt": "2027-01-01T08:12:47Z",
+  "startedAt": "2027-01-02T07:42:20Z",
   "status": "missing_backing"
 }
