@@ -11245,5 +11245,47 @@
       "tba": 0,
       "unknown": 1221
     }
+  },
+  {
+    "anno_summary": {
+      "decay_notices": 37,
+      "directory_changes": 16,
+      "tip_count": 66
+    },
+    "annotations_sha256": "f32840d823f69cbc0b862662f312da534123fe7b93cd4f9cb1031b1c74125279",
+    "archived_at": "2027-01-02T06:12:42.689674+00:00",
+    "band_counts": {
+      "geo": 1863,
+      "leo": 30864,
+      "meo": 3707
+    },
+    "base_snapshot_date": "2027-01-01",
+    "base_snapshot_sha256": "7a687b919c93827da53af758528771f88662fc30ff538a9fd960ed2d931c8499",
+    "compressed_bytes": 11741716,
+    "conjunctions_sha256": "a9b88a0204920d002bb3163a740be128dadea8b82b7eadebc1ea13eefaff90ea",
+    "content_schema": "rso-core-v1",
+    "content_sha256": "26d99fc8c191da6329cfd8356dbc451659edc532584cb167c1281c8a6bd3842f",
+    "date": "2027-01-02",
+    "delta": {
+      "decayed": 1,
+      "new": 0,
+      "updated": 29327
+    },
+    "delta_window_end_utc": "2027-01-02T00:00:00Z",
+    "delta_window_start_utc": "2027-01-01T00:00:00Z",
+    "object_count": 70232,
+    "on_orbit_count": 36434,
+    "provenance": "rolling_gp_history_delta",
+    "query_strategy": "prior_snapshot_plus_bounded_gp_history_delta",
+    "reentered_count": 33798,
+    "sha256": "be3f4c336ee4961034470be6244dd46967a254eae72e5a22888c19af4b6b77b3",
+    "state_as_of_utc": "2027-01-02T00:00:00Z",
+    "type_counts": {
+      "debris": 12519,
+      "payload": 20381,
+      "rocket": 2313,
+      "tba": 0,
+      "unknown": 1221
+    }
   }
 ]
