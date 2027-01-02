@@ -1,0 +1,119 @@
+{
+  "blockHash": "0x30666029213c253b5c1623fdb850beb9214cade3bcea1f9b6297b662aa240a0c",
+  "date": "2027-01-02",
+  "docRef": 20270102000000,
+  "node": {
+    "attester": "0x226db9fe9ed3eb91baeccb081f4505a799e4e376",
+    "nodeId": "github:ompub/rso",
+    "repository": "OMPub/RSO",
+    "workflowRunId": "53258164272"
+  },
+  "publishedForSweeperAt": "2027-01-02T06:13:07Z",
+  "schema": "rso-signed-attestation-v1",
+  "signed": {
+    "prepared": {
+      "attestation": {
+        "attester": "0x226db9fe9ed3eb91baeccb081f4505a799e4e376",
+        "deadline": 1799475187,
+        "docBlock": {
+          "contentHash": "0x26d99fc8c191da6329cfd8356dbc451659edc532584cb167c1281c8a6bd3842f",
+          "docChainId": "0x6011620b5a3faa23f8078c2af0bb1a87bb85a68f784abdf3dbae67939c399bea",
+          "docRef": 20270102000000,
+          "parentHash": "0x466710bfe6c3e02fbdb5152157987134d23629177564f541e02c41ff096f0df5"
+        },
+        "onBehalfOf": "0x0000000000000000000000000000000000000000",
+        "uri": "data:application/vnd.ompub.rso.publication-locator.v1+json;base64,eyJidW5kbGVTaGEyNTYiOiIxZTI0NTMyYzI1MGU3NjMwNmU4ZTc5MGVlMWFlMDEwNmYzNmVhYzlkOGFjMDU2ZDQwOTNmMTk2NTY5OGI4MmQ4IiwibG9jYXRpb25zIjpbImh0dHBzOi8vZ2l0aHViLmNvbS9PTVB1Yi9SU08vcmVsZWFzZXMvZG93bmxvYWQvcnNvLWFyY2hpdmUtMjAyNy0wMS0wMi9yc28tYXJjaGl2ZS0yMDI3LTAxLTAyLnRhci5neiJdLCJub2RlSWQiOiJnaXRodWI6b21wdWIvcnNvIn0="
+      },
+      "chainId": 11155111,
+      "contract": "DocChain",
+      "contractAddress": "0x867fcc4f0339009043e9f6e554dd516bcf1bcaa9",
+      "network": "sepolia",
+      "preparedAt": "2027-01-02T06:13:07Z",
+      "schema": "doc-chain-prepared-attestation-v1",
+      "typedData": {
+        "domain": {
+          "chainId": 11155111,
+          "name": "Doc Chain",
+          "verifyingContract": "0x867fcc4f0339009043e9f6e554dd516bcf1bcaa9",
+          "version": "1"
+        },
+        "message": {
+          "attester": "0x226db9fe9ed3eb91baeccb081f4505a799e4e376",
+          "deadline": 1799475187,
+          "docBlock": {
+            "contentHash": "0x26d99fc8c191da6329cfd8356dbc451659edc532584cb167c1281c8a6bd3842f",
+            "docChainId": "0x6011620b5a3faa23f8078c2af0bb1a87bb85a68f784abdf3dbae67939c399bea",
+            "docRef": 20270102000000,
+            "parentHash": "0x466710bfe6c3e02fbdb5152157987134d23629177564f541e02c41ff096f0df5"
+          },
+          "onBehalfOf": "0x0000000000000000000000000000000000000000",
+          "uri": "data:application/vnd.ompub.rso.publication-locator.v1+json;base64,eyJidW5kbGVTaGEyNTYiOiIxZTI0NTMyYzI1MGU3NjMwNmU4ZTc5MGVlMWFlMDEwNmYzNmVhYzlkOGFjMDU2ZDQwOTNmMTk2NTY5OGI4MmQ4IiwibG9jYXRpb25zIjpbImh0dHBzOi8vZ2l0aHViLmNvbS9PTVB1Yi9SU08vcmVsZWFzZXMvZG93bmxvYWQvcnNvLWFyY2hpdmUtMjAyNy0wMS0wMi9yc28tYXJjaGl2ZS0yMDI3LTAxLTAyLnRhci5neiJdLCJub2RlSWQiOiJnaXRodWI6b21wdWIvcnNvIn0="
+        },
+        "primaryType": "DocAttestation",
+        "types": {
+          "DocAttestation": [
+            {
+              "name": "attester",
+              "type": "address"
+            },
+            {
+              "name": "onBehalfOf",
+              "type": "address"
+            },
+            {
+              "name": "docBlock",
+              "type": "DocBlock"
+            },
+            {
+              "name": "uri",
+              "type": "string"
+            },
+            {
+              "name": "deadline",
+              "type": "uint256"
+            }
+          ],
+          "DocBlock": [
+            {
+              "name": "docChainId",
+              "type": "bytes32"
+            },
+            {
+              "name": "docRef",
+              "type": "uint64"
+            },
+            {
+              "name": "parentHash",
+              "type": "bytes32"
+            },
+            {
+              "name": "contentHash",
+              "type": "bytes32"
+            }
+          ],
+          "EIP712Domain": [
+            {
+              "name": "name",
+              "type": "string"
+            },
+            {
+              "name": "version",
+              "type": "string"
+            },
+            {
+              "name": "chainId",
+              "type": "uint256"
+            },
+            {
+              "name": "verifyingContract",
+              "type": "address"
+            }
+          ]
+        }
+      }
+    },
+    "schema": "doc-chain-signed-attestation-v1",
+    "signature": "0x84be05e330c51a791331bcaf4819996dc880b4f7b8df8c08ccce7bb45c4c80340d7572e262fbd631e66c4b8f6a07961d7a5b224bf721f99912acb9c842dafb471c",
+    "signedAt": "2027-01-02T06:13:07Z"
+  }
+}
